@@ -1,5 +1,7 @@
 # HypeDC
 
+*Team project for the Digital Image Processing course, Monsoon 2026.*
+
 Hyperspectral satellites produce far more data than a small satellite can send
 down, so the data has to be compressed on board. The standard for this, CCSDS
 123.0-B-2, is normally built on FPGAs or ASICs, and it keeps a full previous
@@ -11,7 +13,7 @@ run as streaming pipelines on an ESP32-S3 with raw HYPSO-1 captures, and
 evaluation measures compression, memory, and whether the chip keeps up with the
 sensor at 22 frames/s.
 
-## Github Link: https://github.com/winterdew/DIP_HypeDC
+## Github Link: https://github.com/ivv12/HypeDC
 
 ## Results
 
